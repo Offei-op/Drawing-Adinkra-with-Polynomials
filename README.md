@@ -1,0 +1,1 @@
+"# Drawing-Adinkra-with-Polynomials" 
