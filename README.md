@@ -1,1 +1,1 @@
-"# Drawing-Adinkra-with-Polynomials" 
+# Drawing-Adinkra-with-Polynomials
